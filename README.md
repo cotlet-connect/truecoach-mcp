@@ -139,7 +139,7 @@ Ask your agent: "Copy this week's workouts for Jess into next week and move her 
 
 #### How do I bulk import clients and their starting programs into TrueCoach from a spreadsheet?
 
-Partly. TrueCoach's bulk import is done by its support from your CSV, and the programs must exist first. With Cotlet, your agent can add clients one by one in your TrueCoach account from your spreadsheet and assign each a program. Nothing is created until you say yes.
+Yes. TrueCoach's own bulk import is done by its support from your CSV, and the programs must exist first. With Cotlet, your agent adds every client from your spreadsheet in your TrueCoach account and assigns each a program. Nothing is created until you say yes. After that it does the whole list on its own.
 
 Ask your agent: "Take the clients in this spreadsheet and add each to TrueCoach with email and group. Show me the first five before you start."
 
@@ -161,7 +161,7 @@ Ask your agent: "Read my unanswered TrueCoach client messages from this week and
 
 #### Can an AI send weekly check-in forms to my clients and collect the answers from TrueCoach?
 
-Partly. TrueCoach delivers check-ins as workouts or documents and no native form builder was found. With Cotlet, your agent reads each client's check-in answers in TrueCoach and puts them in one summary. Anything sent to clients waits until you say yes.
+Partly. TrueCoach has no form builder and delivers check-ins as workouts or documents. With Cotlet, your agent reads each client's check-in answers in TrueCoach and puts them in one summary. It can send the check-in workout every week. Nothing is sent until you say yes to the rule once.
 
 Ask your agent: "Collect this week's check-in answers from my TrueCoach clients and put them in one summary, one row per client."
 
@@ -201,7 +201,7 @@ As an API endpoint: Yes. Save the message read as an endpoint in Cotlet and call
 
 #### How do I send a welcome email in Gmail every time a new client joins TrueCoach?
 
-Partly. TrueCoach's help centre describes onboarding emails through Zapier and Gmail. With Cotlet, your agent lists the newest clients in TrueCoach and drafts a welcome email for each in your Gmail, signed in in the same Cloud Browser. Nothing is sent until you say yes.
+Yes. With Cotlet, an automation in the cloud checks for new TrueCoach clients every hour and sends each a welcome email from your Gmail, signed in in the same Cloud Browser. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List the clients who joined TrueCoach this week and draft a welcome email for each in Gmail. Do not send."
 
@@ -209,7 +209,7 @@ As an API endpoint: Yes. Save the new-client list as an endpoint in Cotlet and c
 
 #### Can I connect TrueCoach to Google Calendar or Calendly so in-person sessions and bookings show up in one place?
 
-Partly. Coaches report no booking for in-person sessions in TrueCoach. With Cotlet, your agent reads your clients' scheduled sessions and adds them as events in Google Calendar, signed in in the same Cloud Browser. Nothing is added until you say yes.
+Partly. Coaches report no booking for in-person sessions in TrueCoach, so those never appear on any screen. With Cotlet, an automation reads your clients' scheduled sessions every hour and adds them as events in Google Calendar. Nothing is added until you say yes to the rule once.
 
 Ask your agent: "Add next week's TrueCoach sessions to my Google Calendar, one event per client session with the client name."
 
@@ -241,7 +241,7 @@ Ask your agent: "Export Ria's TrueCoach workouts from the last six months with t
 
 #### How do I move my programs and client history from TrueCoach to Everfit, CoachRx or Trainerize without retyping everything?
 
-Partly. Coaches report TrueCoach has no export another app can import. With Cotlet, your agent reads your programs and client history in TrueCoach and enters them in the new app, both signed in in your Cloud Browser. Nothing is created until you say yes.
+Yes. Coaches report TrueCoach has no export another app can import. With Cotlet, your agent reads your programs and client history in TrueCoach and enters them in the new app, both signed in in your Cloud Browser. Nothing is created until you say yes. After that it moves everything on its own.
 
 Ask your agent: "Read my three TrueCoach programs and rebuild each one in Trainerize with the same workouts. Show me the first program before you save."
 
